@@ -1,7 +1,7 @@
 # Project Name
 * 未定
 
-# 更新ルール
+# Rules
 * 未定 
 
 # Usage
