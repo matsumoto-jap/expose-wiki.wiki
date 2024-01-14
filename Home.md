@@ -1,7 +1,7 @@
 # Project Name
-* 未定
+* Expose
 # Objective
-* 未定
+* プロフィール共有による相互理解とコミュニケーションの活性化
 # Rules
 * **Publicのため機微情報は記載しないこと**
 * 気づいたら即Wikiに書き留めること
